@@ -1,17 +1,25 @@
-Question: What is the capital of France?
-Answer: Paris is the capital of France.
+Q: What is the capital of France?
+A: Paris is the capital of France.
 
-Question: How does photosynthesis work?
-Answer: Plants convert light energy into chemical energy using chlorophyll.
+Q: How does photosynthesis work?
+A: Plants convert light energy into chemical energy using chlorophyll.
 
-Question: What is the speed of light?
-Answer: Approximately 299,792,458 meters per second in vacuum.
+Q: What is the speed of light?
+A: Approximately 299,792,458 meters per second in vacuum. --
+func main(){
 
-Note: pramod Shenkar
+}--
+
 # Example comment
---
+Note: pramod Shenkar
+
+* Extension:
+    - v1: 
+    - v2: 
+
+code --    
 package main  
 
-func main(()()()({
+func main(){
     fmt.Println("hello")
 } --

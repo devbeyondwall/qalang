@@ -15,7 +15,10 @@
           {"scope": "keyword.question.xyz", "settings": {"foreground": "#98C379"}},  
           {"scope": "keyword.answer.xyz", "settings": {"foreground": "#56B6C2"}},    
           {"scope": "keyword.note.xyz", "settings": {"foreground": "#E06C75"}},      
-          {"scope": "comment.line.xyz", "settings": {"foreground": "#5C6370"}}
+          {"scope": "comment.line.xyz", "settings": {"foreground": "#5C6370"}},
+          {"scope": "invisible.xyz", "settings": {"foreground": "#2a2a2a"}},
+          {"scope": "markup.topic.xyz", "settings": {"foreground": "#D4BC7D"}},
+          {"scope": "markup.list.xyz", "settings": {"foreground": "#61AFEF"}}
         ]
       }
     }
