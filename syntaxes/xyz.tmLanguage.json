@@ -1,0 +1,17 @@
+{
+  "scopeName": "source.xyz",
+  "patterns": [
+    {"match": "^Question:.*$", "name": "keyword.question.xyz"},
+    {"match": "^Answer:.*$", "name": "keyword.answer.xyz"},
+    {"match": "^#.*$", "name": "comment.line.xyz"},
+    {"match": "^Note:.*$", "name": "keyword.note.xyz"},
+    {
+      "begin": "--", 
+      "end": "--", 
+      "name": "markup.fenced_code.block.xyz", 
+      "patterns": [  
+        {"include": "source.go"}
+      ]
+    }
+  ]
+}

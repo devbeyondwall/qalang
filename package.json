@@ -1,0 +1,23 @@
+{
+  "name": "xyz-syntax",
+  "version": "0.0.1",
+  "engines": {"vscode": "^1.0.0"},
+  "contributes": {
+    "languages": [{"id": "xyz", "extensions": [".xyz"]}],
+    "grammars": [{
+      "language": "xyz",
+      "scopeName": "source.xyz",
+      "path": "./syntaxes/xyz.tmLanguage.json"
+    }],
+    "configurationDefaults": {
+      "editor.tokenColorCustomizations": {
+        "textMateRules": [
+          {"scope": "keyword.question.xyz", "settings": {"foreground": "#98C379"}},  
+          {"scope": "keyword.answer.xyz", "settings": {"foreground": "#56B6C2"}},    
+          {"scope": "keyword.note.xyz", "settings": {"foreground": "#E06C75"}},      
+          {"scope": "comment.line.xyz", "settings": {"foreground": "#5C6370"}}
+        ]
+      }
+    }
+  }
+}
