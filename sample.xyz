@@ -1,25 +1,43 @@
-Q: What is the capital of France?
-A: Paris is the capital of France.
+# This is a comment - shows in muted gray
 
-Q: How does photosynthesis work?
-A: Plants convert light energy into chemical energy using chlorophyll.
+* Topic: Go Programming Basics
+* Topic: Database Queries
 
-Q: What is the speed of light?
-A: Approximately 299,792,458 meters per second in vacuum. --
-func main(){
+Q: What is a goroutine?
+A: A lightweight thread managed by Go runtime.
 
-}--
+Q: How to declare variables in Go?
+A: Using var, :=, or const keywords.
 
-# Example comment
-Note: pramod Shenkar
+Note: Remember to handle errors properly in production code.
 
-* Extension:
-    - v1: 
-    - v2: 
+* Lists and Examples:
+    - Item one: Basic syntax
+    - Item two: Advanced features
+    1. First step: Install Go
+    2. Second step: Set up workspace
+    3. Third step: Write code
 
-code --    
-package main  
+Q: Example of Go function --
+func Add(a, b int) int {
+    return a + b
+}
+--
 
-func main(){
-    fmt.Println("hello")
-} --
+Q: Database query example
+:SELECT id, name, email 
+FROM users 
+WHERE status = 'active'
+ORDER BY created_at DESC:
+
+Q: Run a shell command
+$ go run main.go
+
+Q: Another shell example
+$ docker ps -a
+
+* Advanced Topics:
+    - Concurrency patterns
+    - Error handling
+    1. Channels
+    2. Goroutines   

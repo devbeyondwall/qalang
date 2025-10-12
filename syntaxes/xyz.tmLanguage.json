@@ -6,9 +6,19 @@
       "end": "(--)", 
       "beginCaptures": {"1": {"name": "invisible.xyz"}},
       "endCaptures": {"1": {"name": "invisible.xyz"}},
-      "patterns": [  
-        {"include": "source.go"}
-      ]
+      "patterns": [{"include": "source.go"}]
+    },
+    {
+      "begin": "(:)", 
+      "end": "(:)", 
+      "beginCaptures": {"1": {"name": "invisible.xyz"}},
+      "endCaptures": {"1": {"name": "invisible.xyz"}},
+      "patterns": [{"include": "source.sql"}]
+    },
+    {
+      "match": "^\\$\\s+.*$",
+      "name": "source.shell",
+      "patterns": [{"include": "source.shell"}]
     },
     {"match": "^Q:[^-]*", "name": "keyword.question.xyz"},
     {"match": "^A:[^-]*", "name": "keyword.answer.xyz"},
