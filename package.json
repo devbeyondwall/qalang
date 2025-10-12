@@ -1,7 +1,13 @@
 {
   "name": "xyz-syntax",
-  "version": "0.0.1",
-  "engines": {"vscode": "^1.0.0"},
+  "displayName": "XYZ Syntax Highlighter",
+  "description": "Syntax highlighting for .xyz note files with Go, MySQL, and Shell support",
+  "version": "1.0.0",
+  "publisher": "pramodshenkar2210",
+  "engines": {"vscode": "^1.60.0"},
+  "categories": ["Programming Languages"],
+  "keywords": ["xyz", "syntax", "highlighting", "notes"],
+  "license": "MIT",
   "contributes": {
     "languages": [{"id": "xyz", "extensions": [".xyz"]}],
     "grammars": [{
