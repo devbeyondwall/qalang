@@ -1,6 +1,6 @@
-# XYZ Syntax Highlighter
+# notes Syntax Highlighter
 
-Syntax highlighting for `.xyz` files with embedded code support.
+Syntax highlighting for `.notes` files with embedded code support.
 
 ## Features
 - Question/Answer highlighting

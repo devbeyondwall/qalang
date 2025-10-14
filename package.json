@@ -1,19 +1,19 @@
 {
   "name": "xyz-syntax",
-  "displayName": "XYZ Syntax Highlighter",
+  "displayName": "xyz Syntax Highlighter",
   "description": "Syntax highlighting for .xyz note files with Go, MySQL, and Shell support",
   "version": "1.0.0",
   "publisher": "pramodshenkar2210",
   "engines": {"vscode": "^1.60.0"},
   "categories": ["Programming Languages"],
-  "keywords": ["xyz", "syntax", "highlighting", "notes"],
+  "keywords": ["xyz", "syntax", "highlighting", "xyz"],
   "license": "MIT",
   "contributes": {
     "languages": [{"id": "xyz", "extensions": [".xyz"]}],
     "grammars": [{
       "language": "xyz",
       "scopeName": "source.xyz",
-      "path": "./syntaxes/xyz.tmLanguage.json"
+      "path": "./xyz.tmLanguage.json"
     }],
     "configurationDefaults": {
       "editor.tokenColorCustomizations": {
