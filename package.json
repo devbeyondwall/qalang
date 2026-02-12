@@ -1,30 +1,30 @@
 {
-  "name": "xyz-syntax",
-  "displayName": "xyz Syntax Highlighter",
-  "description": "Syntax highlighting for .xyz note files with Go, MySQL, and Shell support",
+  "name": "notes",
+  "displayName": "notes",
+  "description": "Syntax highlighting for .notes note files with Go, MySQL, and Shell support",
   "version": "1.0.0",
   "publisher": "pramodshenkar2210",
   "engines": {"vscode": "^1.60.0"},
   "categories": ["Programming Languages"],
-  "keywords": ["xyz", "syntax", "highlighting", "xyz"],
+  "keywords": ["notes", "highlighting"],
   "license": "MIT",
   "contributes": {
-    "languages": [{"id": "xyz", "extensions": [".xyz"]}],
+    "languages": [{"id": "notes", "extensions": [".notes"]}],
     "grammars": [{
-      "language": "xyz",
-      "scopeName": "source.xyz",
-      "path": "./xyz.tmLanguage.json"
+      "language": "notes",
+      "scopeName": "source.notes",
+      "path": "./notes.tmLanguage.json"
     }],
     "configurationDefaults": {
       "editor.tokenColorCustomizations": {
         "textMateRules": [
-          {"scope": "keyword.question.xyz", "settings": {"foreground": "#98C379"}},  
-          {"scope": "keyword.answer.xyz", "settings": {"foreground": "#56B6C2"}},    
-          {"scope": "keyword.note.xyz", "settings": {"foreground": "#E06C75"}},      
-          {"scope": "comment.line.xyz", "settings": {"foreground": "#5C6370"}},
-          {"scope": "invisible.xyz", "settings": {"foreground": "#2a2a2a"}},
-          {"scope": "markup.topic.xyz", "settings": {"foreground": "#D4BC7D"}},
-          {"scope": "markup.list.xyz", "settings": {"foreground": "#61AFEF"}}
+          {"scope": "keyword.question.notes", "settings": {"foreground": "#98C379"}},  
+          {"scope": "keyword.answer.notes", "settings": {"foreground": "#56B6C2"}},    
+          {"scope": "keyword.note.notes", "settings": {"foreground": "#E06C75"}},      
+          {"scope": "comment.line.notes", "settings": {"foreground": "#5C6370"}},
+          {"scope": "invisible.notes", "settings": {"foreground": "#2a2a2a"}},
+          {"scope": "markup.topic.notes", "settings": {"foreground": "#D4BC7D"}},
+          {"scope": "markup.list.notes", "settings": {"foreground": "#61AFEF"}}
         ]
       }
     }

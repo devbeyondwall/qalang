@@ -1,64 +1,64 @@
 {
-  "scopeName": "source.xyz",
+  "scopeName": "source.notes",
   "patterns": [
     {
       "begin": "(___)", 
       "end": "(___)", 
-      "beginCaptures": {"1": {"name": "invisible.xyz"}},
-      "endCaptures": {"1": {"name": "invisible.xyz"}},
+      "beginCaptures": {"1": {"name": "invisible.notes"}},
+      "endCaptures": {"1": {"name": "invisible.notes"}},
       "patterns": [{"include": "source.yaml"}]
     },
     {
       "begin": "(__)", 
       "end": "(__)", 
-      "beginCaptures": {"1": {"name": "invisible.xyz"}},
-      "endCaptures": {"1": {"name": "invisible.xyz"}},
+      "beginCaptures": {"1": {"name": "invisible.notes"}},
+      "endCaptures": {"1": {"name": "invisible.notes"}},
       "patterns": [{"include": "source.go"}]
     },
     {
       "begin": "(--)",
       "end": "(--)",
-      "beginCaptures": {"1": {"name": "invisible.xyz"}},
-      "endCaptures": {"1": {"name": "invisible.xyz"}},
+      "beginCaptures": {"1": {"name": "invisible.notes"}},
+      "endCaptures": {"1": {"name": "invisible.notes"}},
       "patterns": [{"include": "source.sql"}]
     },
     {
       "begin": "^(\\$)\\s+",
       "end": "$",
-      "beginCaptures": {"1": {"name": "punctuation.dollar.xyz"}},
+      "beginCaptures": {"1": {"name": "punctuation.dollar.notes"}},
       "contentName": "source.shell",
       "patterns": [{"include": "source.shell"}]
     },
-    {"match": "^Q:.*$", "name": "keyword.question.xyz"},
+    {"match": "^Q:.*$", "name": "keyword.question.notes"},
     {
       "begin": "^A:.*$",
       "end": "^(?!\\s)",
-      "name": "keyword.answer.xyz",
+      "name": "keyword.answer.notes",
       "patterns": [
-        {"match": "\\[([^\\]]*)\\]", "name": "keyword.note.xyz"}
+        {"match": "\\[([^\\]]*)\\]", "name": "keyword.note.notes"}
       ]
     },
-    {"match": "^Note:.*$", "name": "keyword.note.xyz"},
-    {"match": "\\[([^\\]]*)\\]", "name": "keyword.note.xyz"},
-    {"match": "^\\*\\s+.*$", "name": "markup.topic.xyz"},
+    {"match": "^Note:.*$", "name": "keyword.note.notes"},
+    {"match": "\\[([^\\]]*)\\]", "name": "keyword.note.notes"},
+    {"match": "^\\*\\s+.*$", "name": "markup.topic.notes"},
     {
       "match": "^(\\s*\\d+\\.)\\s*(.*)(:)(.*)$",
       "captures": {
-        "1": {"name": "text.xyz"},
-        "2": {"name": "text.xyz"},
-        "3": {"name": "text.xyz"},
-        "4": {"name": "markup.list.xyz"}
+        "1": {"name": "text.notes"},
+        "2": {"name": "text.notes"},
+        "3": {"name": "text.notes"},
+        "4": {"name": "markup.list.notes"}
       }
     },
     { 
       "match": "^(\\s*[-])\\s*(.*)(:)(.*)$",
       "captures": {
-        "1": {"name": "text.xyz"},
-        "2": {"name": "text.xyz"},
-        "3": {"name": "text.xyz"},
-        "4": {"name": "markup.list.xyz"}
+        "1": {"name": "text.notes"},
+        "2": {"name": "text.notes"},
+        "3": {"name": "text.notes"},
+        "4": {"name": "markup.list.notes"}
       }
     },
-    {"match": "^#.*$", "name": "comment.line.xyz"}
+    {"match": "^#.*$", "name": "comment.line.notes"}
   ]
 }
